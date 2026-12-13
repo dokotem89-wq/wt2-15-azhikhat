@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Calculator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Food Delivery Calculator</h1>
+    <form action="/calculate" method="POST">
+      <label>Subtotal (KZT)
+        <input type="number" name="subtotal" min="0" step="0.01" required>
+      </label>
+      <label>Distance (km)
+        <input type="number" name="distance" min="0" step="0.1" required>
+      </label>
+      <label>Rush Hour?
+        <select name="rushHour" required>
+          <option value="no">No</option>
+          <option value="yes">Yes</option>
+        </select>
+      </label>
+      <label>Promo Code (optional)
+        <input type="text" name="promoCode">
+      </label>
+      <label>Tip (%)
+        <input type="number" name="tip" min="0" max="100" value="10" required>
+      </label>
+      <button type="submit">Calculate</button>
+    </form>
+  </div>
+  <footer>
+    <p>Azhikhat Nurai | 252989</p>
+  </footer>
+</body>
+</html>
