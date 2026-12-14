@@ -24,3 +24,17 @@ I used CommonJS because it is easier for node:test.
 A promise queue in storage.js prevents race conditions during concurrent file writes. 
 The routing uses a Map for clean 404/405 handling. 
 Validation strictly checks empty strings before parsing to numbers.
+
+## Screenshots
+
+### Form
+![Form](screenshots/form.png)
+
+### Result
+![Result](screenshots/result.png)
+
+### Validation error (400)
+![Error 400](screenshots/error400.png)
+
+### Postman /api/calculate
+![Postman](screenshots/postman.png)
