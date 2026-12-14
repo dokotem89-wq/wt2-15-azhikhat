@@ -1,1 +1,14 @@
-{}
+{
+  "name": "wt2-15-azhikhat",
+  "version": "1.0.0",
+  "description": "A1 Server-Side Fundamentals - Restaurant and Food Delivery",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "author": "Azhikhat Nurai",
+  "license": "ISC",
+  "dependencies": {}
+}
